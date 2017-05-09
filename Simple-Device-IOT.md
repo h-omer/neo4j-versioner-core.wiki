@@ -1,4 +1,3 @@
-# Simple Device IOT
 ## Problem
 We want to track on Neo4j how a generic Device is working. Every step/routine will be stored into the database, holding up some information about what the device is doing, how the step/routine ends, some additional information for some specific states, and so on.
 A job will use different devices, on a production environment, so we will also store some job information.
